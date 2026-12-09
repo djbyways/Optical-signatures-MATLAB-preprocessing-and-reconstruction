@@ -14,6 +14,8 @@
 % the dependency scripts. If something fails to work - please, contact us
 % jakub@ifpan.edu.pl, derkaczg@ifpan.edu.pl
 %
+% All the programming work was carried out as part of research at the Institute of Physics of the Polish Academy of Sciences.
+%
 % The calculations are:
 %   1) reconstruction of the total NP number N from the electrodynamic weighing (fit);
 %   2) mass-equivalent radius r_m(t) and liquid mass;
@@ -46,9 +48,9 @@
 %   Mie_ab_mex_omp
 % If the compiled MEX versions are not available, pure-MATLAB fallback
 % versions with the same names can be used. They are slower but sufficient
-% for reproducing the calculations - see links to Mätzler MATLAB code below
+% for reproducing the calculations - see links to MÃ¤tzler MATLAB code below
 
-%   Q_Mie.m =  Mie.m  by Mätzler <-- https://github.com/garatbeo/Mie-Simulation-Maetzler-MATLAB-code
+%   Q_Mie.m =  Mie.m  by MÃ¤tzler <-- https://github.com/garatbeo/Mie-Simulation-Maetzler-MATLAB-code
 %   Mie_ab.m 
 %   Mie_pt.m
 %
@@ -324,7 +326,7 @@ rho_blue = 4*pi*a_NP*(n_SiO2_blue - 1)/lambda_blue;
 x_red  = 2*pi*a_NP/lambda_red;
 x_blue = 2*pi*a_NP/lambda_blue;
 
-% Full-Mie scattering efficiencies. In the Mätzler-style result vector used
+% Full-Mie scattering efficiencies. In the MÃ¤tzler-style result vector used
 % here, element 2 is Q_sca and other elements are discarded as not needed here.
 % These replace the exploratory Rayleigh estimates.
 mie_result_red  = Q_Mie(n_SiO2_red,x_red);
