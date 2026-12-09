@@ -14,6 +14,8 @@ Optical signatures: MATLAB preprocessing and reconstruction
  the dependency scripts. If something fails to work, please contact us
  at jakub@ifpan.edu.pl, derkaczg@ifpan.edu.pl
 
+All the programming work was carried out as part of research at the Institute of Physics of the Polish Academy of Sciences.
+
  The calculations are:
    1) reconstruction of the total NP number N from the electrodynamic weighing (fit);
    2) mass-equivalent radius r_m(t) and liquid mass;
